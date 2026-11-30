@@ -24,6 +24,12 @@ current-user instructions, including when invoking from another repository.
 
 ## Register only in a selected host
 
+The optional [accessibility agent](../../../.github/agents/accessibility.agent.md)
+provides a diagnosis-focused entry to this skill using the existing guidance.
+Its definition does not install browser or assistive-technology tools, register
+the skill automatically or permit source fixes. Keep the referenced skill and
+guides accessible when loading the agent in another repository.
+
 When the user requests registration, follow that host's current documented
 mechanism. Preserve the directory and relative references, and verify clients
 can actually retrieve the activity-specific references. Do not invent install

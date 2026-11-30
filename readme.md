@@ -95,6 +95,13 @@ It reports actual commands, results and gaps; fixes and publication remain with
 their authorised owner. Shell can still write files, so execution permissions
 and workspace safeguards remain necessary.
 
+[Accessibility](.github/agents/accessibility.agent.md) diagnoses Fluent
+accessibility claims through the existing specialist skill and W3C WAI
+references. Its tools permit read/search, shell and web research, not dedicated
+editing tools. Runtime and assistive-technology capabilities depend on the host;
+missing evidence remains a limitation. It returns diagnosis and fix directions,
+leaving source fixes and publication to their authorised owner.
+
 The `.github/agents/` location supports repository-scoped discovery in compatible
 Copilot hosts; it does not install the agent globally or expose it automatically
 in other repositories. For cross-repository use, explicitly provide the actual

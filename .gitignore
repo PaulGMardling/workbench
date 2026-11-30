@@ -12,6 +12,7 @@
 !/.github/agents/implementer.agent.md
 !/.github/agents/planner.agent.md
 !/.github/agents/researcher.agent.md
+!/.github/agents/accessibility.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md
