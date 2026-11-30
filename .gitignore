@@ -10,6 +10,7 @@
 !/.github/agents/reviewer.agent.md
 !/.github/agents/tester.agent.md
 !/.github/agents/implementer.agent.md
+!/.github/agents/planner.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md
@@ -38,6 +39,7 @@
 !/workflows/finish-task.md
 !/workflows/agent-entry.md
 !/workflows/task-handoff.md
+!/workflows/plan-task.md
 !/skills/
 /skills/*
 !/skills/fluent-a11y-diagnosis/

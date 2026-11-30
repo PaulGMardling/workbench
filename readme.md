@@ -9,13 +9,14 @@ installed agent framework or scheduler.
 ## Start here
 
 Read [AGENTS.md](AGENTS.md) and [agent entry](workflows/agent-entry.md). Entry
-contains proportionate triage and routes to three operational guides:
+contains proportionate triage and routes to operational guides:
 
 | Need | Guide |
 | --- | --- |
 | Select, validate, create or retain a workspace | [Workspace](workflows/start-task.md) |
 | Implement, commit/push or maintain an existing PR | [Delivery](workflows/finish-task.md) |
 | Review code or a plan | [Review](conventions/review-protocol.md) |
+| Plan an uncertain or multi-part change | [Planning](workflows/plan-task.md) |
 
 Load only the applicable sections. The short legacy convention files remain
 compatibility pointers for existing host instructions; they are not extra
@@ -62,6 +63,12 @@ read-only work does not require a workstation inventory.
 ## Optional capabilities
 
 ### Agents
+
+[Planner](.github/agents/planner.agent.md) provides a read/search-only design
+pass using entry and the planning guide. It compares practical approaches and
+returns evidence-backed steps, dependencies and acceptance checks without
+editing or executing. Use it when planning is requested or uncertainty warrants
+it, not as a mandatory stage for every change.
 
 [Implementer](.github/agents/implementer.agent.md) makes a bounded authorised
 change using the entry, workspace and delivery guides. Its tools permit
