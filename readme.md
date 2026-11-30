@@ -63,6 +63,12 @@ read-only work does not require a workstation inventory.
 
 ### Agents
 
+[Implementer](.github/agents/implementer.agent.md) makes a bounded authorised
+change using the entry, workspace and delivery guides. Its tools permit
+read/search, editing and shell. It preserves existing work, runs covering checks
+and returns changes and evidence; the owning coordinator retains authorised
+delivery and arranges required independent review or verification.
+
 [Reviewer](.github/agents/reviewer.agent.md) is an optional
 Copilot custom-agent definition. It reads the existing entry and review protocol
 rather than duplicating them. Its tool list permits read/search, not shell,

@@ -9,6 +9,7 @@
 /.github/agents/*
 !/.github/agents/reviewer.agent.md
 !/.github/agents/tester.agent.md
+!/.github/agents/implementer.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md
