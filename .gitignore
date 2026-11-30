@@ -11,6 +11,7 @@
 !/.github/agents/tester.agent.md
 !/.github/agents/implementer.agent.md
 !/.github/agents/planner.agent.md
+!/.github/agents/researcher.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md

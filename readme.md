@@ -64,6 +64,12 @@ read-only work does not require a workstation inventory.
 
 ### Agents
 
+[Researcher](.github/agents/researcher.agent.md) answers bounded codebase
+questions with read/search tools. It traces callers, contracts and failure paths,
+identifies reusable mechanisms and returns cited evidence and uncertainties.
+It does not execute checks, edit source or turn research into an unrequested
+implementation plan.
+
 [Planner](.github/agents/planner.agent.md) provides a read/search-only design
 pass using entry and the planning guide. It compares practical approaches and
 returns evidence-backed steps, dependencies and acceptance checks without
