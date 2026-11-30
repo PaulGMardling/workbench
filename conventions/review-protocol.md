@@ -17,8 +17,12 @@ responsibility; do not create a duplicate just to change its name.
 If the capability is unavailable, disclose the missing independent pass and
 leave required independence incomplete rather than inventing approval.
 
-For PR review sessions, use the actual PR number in the title (`PR #123`).
-Never guess a number; non-PR audits keep a descriptive title.
+For PR review sessions, use the actual PR number and author from GitHub.
+When reviewing someone else's PR, include their GitHub username in the title
+(`PR #37230 - dmytrokirpa`). For the current user's own PRs, use only `PR #123`.
+Compare the PR author with the verified current-user GitHub account; never guess
+either identity. Apply this format when creating a session or correcting an
+existing title. Non-PR audits keep a descriptive title.
 
 ## Method
 
