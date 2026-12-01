@@ -102,6 +102,13 @@ editing tools. Runtime and assistive-technology capabilities depend on the host;
 missing evidence remains a limitation. It returns diagnosis and fix directions,
 leaving source fixes and publication to their authorised owner.
 
+[CI fixer](.github/agents/ci-fixer.agent.md) reproduces a reported failing job,
+makes a bounded local correction and reruns the relevant checks. Its tools
+permit read/search, editing and shell. The caller supplies run/revision/log
+context; infrastructure and pipeline changes return to the coordinator.
+It never weakens validation or equates a local pass with successful remote CI.
+Delivery and remote CI operations remain with their authorised owner.
+
 The `.github/agents/` location supports repository-scoped discovery in compatible
 Copilot hosts; it does not install the agent globally or expose it automatically
 in other repositories. For cross-repository use, explicitly provide the actual
