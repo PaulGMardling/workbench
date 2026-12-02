@@ -109,6 +109,13 @@ context; infrastructure and pipeline changes return to the coordinator.
 It never weakens validation or equates a local pass with successful remote CI.
 Delivery and remote CI operations remain with their authorised owner.
 
+[Debugger](.github/agents/debugger.agent.md) reproduces and diagnoses a
+reported application/runtime defect, traces relevant source and contracts, and
+returns evidence-backed conclusions and a focused fix direction. Its tools
+permit read/search and execution, not dedicated editing tools; it does not
+modify source, tests or configuration. It is distinct from the CI fixer, which
+can make a bounded local correction to an assigned failing job.
+
 The `.github/agents/` location supports repository-scoped discovery in compatible
 Copilot hosts; it does not install the agent globally or expose it automatically
 in other repositories. For cross-repository use, explicitly provide the actual

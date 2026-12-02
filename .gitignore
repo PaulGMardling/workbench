@@ -14,6 +14,7 @@
 !/.github/agents/researcher.agent.md
 !/.github/agents/accessibility.agent.md
 !/.github/agents/ci-fixer.agent.md
+!/.github/agents/debugger.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md
