@@ -15,13 +15,34 @@ rules. This is a reading guide for agents and people, not an executable schema.
 | Entry `git` | Exactly `baseRemote`, `pushRemote`, `baseBranch`, each a nonempty string; verify actual roles separately |
 | Entry `branching` | Either `explicitBranchRequired: true` or nonempty `templates`; not both |
 | `branching.requiresAlias` | Optional boolean for template strategies; require the alias when true |
-| `templates` | Task-type keys to nonempty templates; placeholders limited to `{alias}`, `{identifier}`, `{description}` |
+| `templates` | Task-type keys to a nonempty string or exactly a `linked`/`unlinked` mapping; see association rules below |
 | Entry `overlays` | Optional list of distinct workbench-relative Markdown paths, resolving inside the workbench |
 
 Descriptions use the branch convention's kebab-case rules. Types and placeholder
 values are required only by the selected strategy. After substitution, validate
 the complete name with repository policy and Git syntax, not the template alone.
 An example is not permission to change remotes, create resources or publish.
+
+## Template association
+
+For each task type, a variant mapping requires exactly `linked` and `unlinked`,
+both nonempty strings. Placeholders are limited to `{alias}`, `{identifier}` and
+`{description}`. Each linked variant must include `{identifier}` before
+`{description}`; each unlinked variant must include `{description}` and must not
+include `{identifier}`. A required alias must appear in both variants.
+
+Legacy string templates remain supported, but are usable only for compatible
+task associations: identifier-bearing strings for linked tasks, description-only
+strings for issue-free tasks. Identifier ordering and alias requirements still
+apply. When authoring configuration, validate every declared template/variant.
+
+When resolving a new name, establish linked versus explicitly issue-free
+association first, select the task type/variant, validate compatibility and
+required values, then substitute and check final syntax/policy. Unknown
+association or a missing linked identifier blocks resolution; never invent an
+identifier, drop it or strip separators from a linked template for issue-free
+work. Explicit-branch strategies still require the exact user-supplied name.
+See [branch naming](../conventions/create-branch.md) for the full sequence.
 
 Expand a leading `~/` for path checks. Select an explicit editor override first,
 then `copilotApp.ide` inside Copilot, otherwise entry `ide`. Do not interpret

@@ -66,7 +66,10 @@ Do not also perform manual creation.
 For manual provisioning:
 
 1. Resolve repository, description and only the selected strategy's required
-   type/identifier/alias or explicit branch. Verify the base/push remote roles.
+   type/identifier/alias or explicit branch. For template strategies, establish
+   linked versus explicitly issue-free association before selecting the variant;
+   missing association/identifier evidence blocks naming, not permission to
+   choose a description-only fallback. Verify the base/push remote roles.
    Form the path as `<worktreeRoot>/<branch>` without repeating the repository;
    preserve branch separators. Validate the complete branch with repository
    policy and `git check-ref-format --branch`, and validate the absolute path.
