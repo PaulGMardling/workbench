@@ -4,6 +4,10 @@ No scheduler or adapter is installed or verified by this library. Use this
 reference only when the user requests setup for a selected host, such as TEG.
 Do not add orchestration infrastructure merely to use Markdown instructions.
 
+For Teg, [existing-PR adoption](../workflows/teg.md) defines task admission,
+exclusive ownership, agent guidance, human gates and stopping. It does not
+establish that a Teg version satisfies this checklist or authorise setup.
+
 ## Configure one real host
 
 Read that host's current documented loading and permission contracts. Through
