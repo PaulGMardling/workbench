@@ -23,8 +23,14 @@ it; this agent selects none. Missing required guidance blocks dependent claims.
 
 ## Investigate the question
 
-Establish the question, target/revision, scope and exclusions. Read applicable
-repository instructions. Trace relevant entry points, callers, data flow,
+Establish the question, target/revision, scope and exclusions. Complete or refresh
+the [repository context check](../../workflows/agent-entry.md#repository-context-check)
+before the substantive trace, using only permitted read/search tools. Record
+scoped instructions, relevant skills, source-resolved commands with working
+directories and applicable release obligations in the existing task receipt.
+Unavailable tools or evidence remain gaps, not permission to execute commands.
+
+Trace relevant entry points, callers, data flow,
 contracts, failure paths and tests in current source. Follow one continuous
 trace directly; do not split it into more agents or scan unrelated subsystems.
 
@@ -34,10 +40,11 @@ interpretation. Separate intended behaviour, decisive code evidence and
 unverified runtime assumptions. Test code describes expectations; reading it
 does not establish that a test ran or the behaviour occurred.
 
-Identify relevant validation commands from repository scripts or instructions,
-with working directories and source locators. Label them as proposed checks,
+Use the context receipt's relevant validation recipes and refresh it when the
+trace enters another path or policy scope. Label commands as proposed checks,
 not execution evidence. The caller supplies unavailable revision metadata,
-remote context or runtime evidence; disclose missing or stale inputs.
+remote context or runtime evidence; identify supplied evidence and disclose
+missing or stale inputs.
 
 ## Boundaries and return
 

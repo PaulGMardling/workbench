@@ -13,6 +13,7 @@ contains proportionate triage and routes to operational guides:
 
 | Need | Guide |
 | --- | --- |
+| Establish repository context before planning or research | [Context check](workflows/agent-entry.md#repository-context-check) |
 | Select, validate, create or retain a workspace | [Workspace](workflows/start-task.md) |
 | Implement, commit/push or maintain an existing PR | [Delivery](workflows/finish-task.md) |
 | Address feedback on owned work | [Feedback](workflows/address-feedback.md) |
@@ -26,6 +27,11 @@ prerequisites. See [retiring pointers](#retiring-compatibility-pointers) before
 removing one. Reviews and planning remain read-only. Protected Git effects,
 new PRs, review submission, scheduler activation and cleanup need their own
 authority. A clone does not grant publication consent.
+
+The context check gathers scoped instructions, relevant skills, source-resolved
+commands with working directories and applicable change-file/release rules.
+It does not run those commands or require a `context.md` in target repositories;
+keep its receipt in the conversation or existing private task storage.
 
 ## Personal use versus team adoption
 

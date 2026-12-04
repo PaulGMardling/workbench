@@ -7,6 +7,11 @@ mandatory planner, plan document or extra approval.
 
 ## Ground the approach
 
+Complete or refresh the [repository context check](agent-entry.md#repository-context-check)
+before designing the approach. Carry its scoped instructions, selected skills,
+source-resolved command recipes and applicable release obligations into the
+plan; record gaps without treating unexecuted commands as passing checks.
+
 Establish the requested outcome, exclusions, target/revision and acceptance
 criteria from the request and existing contracts. Inspect applicable repository
 instructions, current code, callers, tests and reusable patterns. Cite decisive
@@ -26,8 +31,10 @@ check dependencies for missing references, self-dependencies and cycles.
 Only completed prerequisites unblock dependent work; failed or blocked work
 does not. Do not turn a single change into a graph administration exercise.
 
-Identify existing validation commands, their working directories and source
-locators. Mark commands as proposed unless execution evidence is supplied.
+Use the context receipt's validation recipes, working directories and source
+locators, refreshing them for newly affected paths. Include required change
+files or other release obligations in the relevant slices and acceptance
+checks. Mark commands as proposed unless execution evidence is supplied.
 For broad migrations, consider introducing compatibility first, moving callers,
 then removing the old contract only after consumers no longer depend on it.
 

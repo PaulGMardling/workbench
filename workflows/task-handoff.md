@@ -4,6 +4,13 @@ Use the host's existing task artifact or private session storage, not another
 tracking service or a committed task log. Include only applicable information.
 Keep sensitive configuration, identity and evidence in authorised storage.
 
+For planning or research, carry the
+[repository context receipt](agent-entry.md#repository-context-check), including
+applicable root/nested instructions, selected skill sources, command recipes
+with working directories and source/evidence status, release obligations and
+gaps. Preserve supplied versus directly observed evidence and refresh affected
+context when the revision, scope or sources change.
+
 For a small task, an illustrative receipt is enough:
 
 ```text
@@ -21,6 +28,7 @@ Coordinator/owning session; repository; verified workspace:
 Source/runtime revision; dirty state and work to preserve:
 Actual local branch; configured publishing remote/branch (if applicable):
 Workbench root/revision; guidance actually read; relevant dirty state:
+Repository context receipt/source locators; command evidence status; release obligations; gaps:
 Selected personal profile/overlays; fingerprints only where resumption needs them:
 Available vs authorised tools; explicit approvals and trusted locators:
 Actual delivery authority and opt-outs; host restrictions; owning publisher:
