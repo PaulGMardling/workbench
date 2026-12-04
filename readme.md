@@ -15,6 +15,7 @@ contains proportionate triage and routes to operational guides:
 | --- | --- |
 | Select, validate, create or retain a workspace | [Workspace](workflows/start-task.md) |
 | Implement, commit/push or maintain an existing PR | [Delivery](workflows/finish-task.md) |
+| Address feedback on owned work | [Feedback](workflows/address-feedback.md) |
 | Review code or a plan | [Review](conventions/review-protocol.md) |
 | Plan an uncertain or multi-part change | [Planning](workflows/plan-task.md) |
 
@@ -115,6 +116,13 @@ returns evidence-backed conclusions and a focused fix direction. Its tools
 permit read/search and execution, not dedicated editing tools; it does not
 modify source, tests or configuration. It is distinct from the CI fixer, which
 can make a bounded local correction to an assigned failing job.
+
+[Feedback fixer](.github/agents/feedback-fixer.agent.md) classifies supplied
+feedback on owned work against current code and fixes only items the user or
+task scope authorises. Its tools permit read/search, editing and shell. The
+caller supplies complete feedback, including inline threads, and its retrieval
+limits. It returns draft replies; replies, thread resolution and delivery remain
+with their authorised owner.
 
 The `.github/agents/` location supports repository-scoped discovery in compatible
 Copilot hosts; it does not install the agent globally or expose it automatically

@@ -15,6 +15,7 @@
 !/.github/agents/accessibility.agent.md
 !/.github/agents/ci-fixer.agent.md
 !/.github/agents/debugger.agent.md
+!/.github/agents/feedback-fixer.agent.md
 !/integrations/
 /integrations/*
 !/integrations/scheduler.md
@@ -44,6 +45,7 @@
 !/workflows/agent-entry.md
 !/workflows/task-handoff.md
 !/workflows/plan-task.md
+!/workflows/address-feedback.md
 !/skills/
 /skills/*
 !/skills/fluent-a11y-diagnosis/

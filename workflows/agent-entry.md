@@ -60,6 +60,7 @@ Never substitute the example, cached guidance or a similarly named repository.
 | --- | --- |
 | Select, create or retain a workspace | [Workspace](start-task.md); stop after the relevant section |
 | Implement or deliver | [Delivery](finish-task.md); target repository instructions |
+| Address feedback on owned work | [Feedback](address-feedback.md), plus delivery for authorised fixes |
 | Plan a change | [Planning](plan-task.md); small, understood changes need no separate planning stage |
 | Review code or a plan | [Review](../conventions/review-protocol.md) |
 | Publish content | [Publication boundary](../conventions/publication.md), plus delivery when applicable |
