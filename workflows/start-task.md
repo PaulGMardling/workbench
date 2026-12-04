@@ -6,6 +6,13 @@ before dependent Git operations.
 
 ## Select a workspace
 
+Before provisioning, choose interactive ownership or
+[Teg-managed maintenance](teg.md). The first Teg workflow adopts an existing
+PR: new work starts interactively with the normal branch and PR gates, then
+requires an explicit ownership handoff. Check the existing task owner before
+creating anything; do not provision parallel interactive and Teg worktrees.
+Keep the task interactive if Teg's admission or permission checks are unmet.
+
 1. Read-only work can use permitted metadata/tools or an existing checkout.
    Never create a worktree solely for analysis or read-only delegation.
 2. Continue related work in its existing owning task session. Verify repository,

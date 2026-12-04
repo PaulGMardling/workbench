@@ -18,6 +18,7 @@ contains proportionate triage and routes to operational guides:
 | Address feedback on owned work | [Feedback](workflows/address-feedback.md) |
 | Review code or a plan | [Review](conventions/review-protocol.md) |
 | Plan an uncertain or multi-part change | [Planning](workflows/plan-task.md) |
+| Hand an existing PR to Teg for bounded maintenance | [Teg workflow](workflows/teg.md) |
 
 Load only the applicable sections. The short legacy convention files remain
 compatibility pointers for existing host instructions; they are not extra
