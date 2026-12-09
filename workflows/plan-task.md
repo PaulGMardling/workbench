@@ -18,6 +18,11 @@ instructions, current code, callers, tests and reusable patterns. Cite decisive
 paths and lines; separate observed facts from assumptions and open questions.
 Do not treat another agent's summary as verified source evidence.
 
+Choose checks using the [behaviour-verification guidance](finish-task.md#verify-observable-behaviour):
+independent expectations and relevant intermediate observations should distinguish
+the requested outcome from plausible failures, not mirror the proposed code.
+Use only techniques warranted by the change; planning does not execute them.
+
 Compare the smallest viable approach with meaningful alternatives, including
 no change where relevant. Explain compatibility, failure paths, migration risk
 and maintenance cost. For UI changes, include applicable interaction,
