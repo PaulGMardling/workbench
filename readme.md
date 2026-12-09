@@ -13,9 +13,10 @@ contains proportionate triage and routes to operational guides:
 
 | Need | Guide |
 | --- | --- |
-| Establish repository context before planning or research | [Context check](workflows/agent-entry.md#repository-context-check) |
+| Establish repository context before planning or research | [Context check](workflows/repository-context.md) |
 | Select, validate, create or retain a workspace | [Workspace](workflows/start-task.md) |
 | Implement, commit/push or maintain an existing PR | [Delivery](workflows/finish-task.md) |
+| Choose checks for the intended behaviour | [Verification](workflows/finish-task.md#verify-observable-behaviour) |
 | Address feedback on owned work | [Feedback](workflows/address-feedback.md) |
 | Review code or a plan | [Review](conventions/review-protocol.md) |
 | Plan an uncertain or multi-part change | [Planning](workflows/plan-task.md) |
@@ -179,10 +180,39 @@ with the current user/host permissions and target repository policy. Check local
 configuration only when the operation depends on it. Do not install tooling
 merely to read or maintain these instructions.
 
+Start a guidance change from observed friction or a missed outcome, not a desire
+to add more rules. Keep authority and safety boundaries explicit while leaving
+task-solving choices to the agent within those boundaries. Prefer a short route
+to the relevant source over copying its details into every entry or agent.
+
+For consequential workflow changes, define success before assessing the candidate
+and compare it with the current guidance on representative routine and tricky
+cases. Keep an unused case for a later check when practical, rather than tuning
+only to the example that prompted the change. Inspect completed outcomes,
+unnecessary questions and rework first; record time or token overhead only when
+actually observed. Note the relevant revision, host/model and execution conditions;
+different conditions limit the comparison, and one successful run is not proof
+of a general improvement.
+
+Use authorised task workspaces and existing private session storage for these
+trials. Do not execute live side effects merely to test guidance, publish task
+records, or add a runner, mandatory benchmark or extra stage to routine work.
+Keep changes that improve the observed outcome without losing required safeguards;
+revise or reject those that do not. Distinguish source/link inspection from a
+live-host trial and state what remains untested.
+
 For code changes in a target project, its own relevant tests and validation still
 apply; this instruction library does not replace them. Neither a
 [handoff receipt](workflows/task-handoff.md) nor polished instructions prove
 agent compliance or host enforcement. Those claims need observed behaviour.
+
+Design references include [Freehand](https://arxiv.org/abs/2612.02442) for reducing
+preset task-solving decisions, [TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles)
+for independent behavioural expectations and checks that can detect violations,
+and [EvalOpt](https://github.com/microsoft/EvalOpt) for evaluating criteria against
+human preferences and held-out examples. These are references, not dependencies
+or installation instructions. Their results do not establish benefits for this
+Workbench or justify changing host permissions or personal safeguards.
 
 ## Retiring compatibility pointers
 

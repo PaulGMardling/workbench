@@ -60,10 +60,47 @@ scope and intended base. Record that identity. Ambiguous matches block PR
 metadata editing, not independently safe commit/push steps. A closed/merged PR
 is not an edit target or permission to create a replacement.
 
+## Verify observable behaviour
+
+Ground acceptance checks in the request and authoritative contracts, not only
+what the implementation currently does. Identify the expectation's source,
+relevant boundaries and limits. Resolve conflicting expectations before treating
+a result as correct. Use existing task context or tests, not a mandatory new
+specification document.
+
+Choose the smallest existing check that distinguishes the intended behaviour
+from the failure. Add focused regression coverage where appropriate; a
+documentation-only change may need only source/link inspection. Do not require
+an oracle framework, property or mutation testing, installations or additional
+agents by default.
+
+For stateful, algorithmic or other behaviour that simple examples may miss,
+select the useful techniques rather than impose the whole list:
+
+- Derive a simple expected result or independent reference model from the
+  contract. Reusing the production calculation to generate its expected answer
+  can reproduce the same defect.
+- Check meaningful intermediate states or events as well as final output.
+  Exercise relevant boundaries and sequences, not just a successful end state.
+- Where safe and useful, confirm the check rejects the known violation or a
+  deliberately wrong observation. For example, an ordering check should reject
+  a result with two contractually ordered items reversed. Keep such challenges
+  within the worker's execution/edit authority and isolated fixtures, not live
+  systems or production data. An unrelated crash does not demonstrate that the
+  intended assertion detects the violation.
+
+Neither the implementation nor its reference model is automatically right.
+Resolve disagreements against the expectation's authority; agreement between
+agents is not a substitute. When a bug escapes a check, determine whether the
+check reached the case, observed its effects and enforced the expected behaviour.
+Strengthen the relevant check where warranted and report remaining evidence
+gaps; a passing result does not prove that the checker can detect every failure.
+
 ## Delivery sequence
 
-1. Check the requested outcome against the acceptance checks established before
-   implementation, not merely whether the patch or tests exist.
+1. [Verify the requested outcome](#verify-observable-behaviour) against the
+   acceptance checks established before implementation, not merely whether
+   the patch or tests exist.
    Complete repository-required and task-relevant validation. Distinguish new
    failures from established baseline failures and optional/unavailable checks.
    Do not claim completion or silently waive required failing/unavailable checks;
