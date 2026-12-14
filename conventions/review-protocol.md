@@ -78,6 +78,9 @@ Suggesting wording never authorises posting it or approving the PR.
 
 ## Pending comments and publication
 
+For copy-ready drafts, mentions, links and final formatting checks, follow
+[the publication guide](publication.md#copy-ready-comments-and-markdown).
+
 When comment wording is approved, stage only approved comments in one pending
 review; skipped comments stay out. Refresh deduplication before staging.
 Approval of wording is not approval of the PR or permission to submit.
